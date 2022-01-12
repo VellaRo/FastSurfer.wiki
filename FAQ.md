@@ -27,44 +27,46 @@
 
 ## Frequent Problems:
 
-__General__:
+* __General__:
 
-* __license not found__ 
+    * __license not found__ 
 	
-	ERROR: FreeSurfer license file /opt/freesurfer/license.txt not found.
+	   ERROR: FreeSurfer license file /opt/freesurfer/license.txt not found.
 
-	you did not export the license:
+	   you did not export the license:
 
-	Answer:
-	```
-	export FS_LICENSE=/pathToLicense/.license
-	```
+	   Answer:
+	   ```
+	   export FS_LICENSE=/pathToLicense/.license
+	   ```
+   * __wrong directory__ 
 	
-* __wrong directory__ 
-	
-	ERROR: no such file or directory
+	   ERROR: no such file or directory
  
-	you might be in the wrong directory
+	   you might be in the wrong directory
 
-	Answer: build in: ../FastSurfer/Singularity | ../FastSurfer/Docker
-		run in: ../FastSurfer
+	   Answer: build in: ../FastSurfer/Singularity | ../FastSurfer/Docker
+		   run in: ../FastSurfer
 		
-__Singularity__:
-		
-* __token expired__ 
-	FATAL: While performing build: failed to post request to remote build service: Failed to verify auth token in request: token is expired (401 Unauthorized)
-	   
-	the token expired:
-	   
-	Answer: create an new Token (see Set up Singularity in FAQ)
+	
 
- * __remote builder storage is full__
+* __Singularity__:
+		
+    * __token expired__ 
+	   
+           FATAL: While performing build: failed to post request to remote build service: Failed to verify auth token in request: token is expired (401 Unauthorized)
+	   
+	   the token expired:
+	   
+	   Answer: create an new Token (see Set up Singularity in FAQ)
+
+    * __remote builder storage is full__
 	
-	FATAL: Unable to push image to library: request did not succeed: quota error: storage quota exceeded (507 Insufficient Storage)
+	   FATAL: Unable to push image to library: request did not succeed: quota error: storage quota exceeded (507 Insufficient Storage)
 	
-	You do not have suficcient space on the remote server.
+	   You do not have suficcient space on the remote server.
 	 
-	Answer: eliminate images on https://cloud.sylabs.io/library/USER , and build again
+	   Answer: eliminate images on https://cloud.sylabs.io/library/USER , and build again
 
 
 
