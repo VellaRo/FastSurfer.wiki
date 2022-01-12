@@ -7,7 +7,7 @@ FastSurferCNN - an advanced deep learning architecture capable of whole brain se
 
 recon-surf - full FreeSurfer alternative for cortical surface reconstruction, mapping of cortical labels and traditional point-wise and ROI thickness analysis in approximately 60 minutes.
 
-* Tutorial
+* [Tutorial] (https://github.com/VellaRo/FastSurfer/wiki/Tutorial)
 * [FreeSurfer](https://github.com/VellaRo/FastSurfer/wiki/FreeSurfer)
 * [output Folder Structure](https://github.com/VellaRo/FastSurfer/wiki/Output-Folder-Structure)
 * FAQ 
