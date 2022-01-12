@@ -54,7 +54,8 @@
 		
     * __token expired__ 
 	   
-           FATAL: While performing build: failed to post request to remote build service: Failed to verify auth token in request: token is expired (401 Unauthorized)
+          FATAL: 
+          While performing build: failed to post request to remote build service: Failed to verify auth token in request: token is expired (401 Unauthorized)
 	   
 	   the token expired:
 	   
