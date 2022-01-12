@@ -1,5 +1,3 @@
-# FastSurfer wiki
-
 ## Overview
 FastSurfer is  a fast and accurate deep-learning based neuroimaging pipeline. FastSurfer provides a full FreeSurfer alternative for volumetric analysis (within 1 minute) and surface-based thickness analysis (within only around 1h run time). The whole pipeline consists of two main parts:
 
