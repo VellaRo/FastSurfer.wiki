@@ -10,5 +10,5 @@ The registration is based on aligning the cortical folding patterns and so direc
 FreeSurfer has several interactive graphical tools for data visualization, analysis, and management. The primary GUI is called Freeview. This tool has many functionalities, which include: visualizing FreeSurfer outputs (surfaces, volumes, ROIs, time courses, overlays and more), editing FreeSurfer-generated volumes, segmentations and parcellations, as well as the ability to manually label MRI data.
  FreeSurfer also has a GUI to assist in the management and analysis of groups of data, called QDEC. 
 
-
+more information on [FreeSurfer Wiki](https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferWiki)
 
