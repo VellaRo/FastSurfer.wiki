@@ -24,6 +24,9 @@
 
 	For more in information see https://sylabs.io/guides/3.6/user-guide/ 
 	
+* Build singularity images:
+  In order to build Singularity images locally you need to be root. 
+  But there is a workaround see [Singularity](https://github.com/VellaRo/FastSurfer/wiki/Singulaity/)
 
 ## Frequent Problems:
 
