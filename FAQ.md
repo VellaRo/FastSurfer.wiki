@@ -26,7 +26,7 @@
 	
 * __Build singularity images__:
   In order to build Singularity images locally you need to be root. 
-  But there is a workaround see [Singularity](https://github.com/VellaRo/FastSurfer/wiki/Singulaity/)
+  But there is a workaround see [Singularity](https://github.com/VellaRo/FastSurfer/wiki/Singulaity/) [TODO]
 
 ## Frequent Problems:
 
